@@ -1,0 +1,14 @@
+Feature,GBM_Importance,RF_Importance,Pearson_Selected,Chi2_Selected,GBM_Selected,RF_Selected,Selection_Count
+Age,0.3827,0.2391,True,True,True,True,4
+NumOfProducts,0.3136,0.1287,True,True,True,True,4
+Balance,0.0793,0.1351,True,True,True,True,4
+EstimatedSalary,0.0208,0.1441,True,True,True,True,4
+IsActiveMember,0.1125,,True,True,True,False,3
+CreditScore,0.0213,0.1416,True,True,False,True,3
+Gender,0.0144,,True,True,False,False,2
+Geography_Germany,0.0496,,True,True,False,False,2
+Geography_Spain,0.0009,,True,True,False,False,2
+Tenure,0.0039,,True,True,False,False,2
+Tenure_Group_Mature,0.0000,,True,True,False,False,2
+HasCrCard,0.0008,,False,False,False,False,0
+Tenure_Group_Developing,0.0001,,False,False,False,False,0
